@@ -1,0 +1,11 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: payments-api
+  description: Handles payment processing
+  annotations:
+    backstage.io/kubernetes-id: payments-api
+spec:
+  type: service
+  owner: user:guest
+  lifecycle: experimental

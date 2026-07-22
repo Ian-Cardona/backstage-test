@@ -1,0 +1,9 @@
+# Reference only -- the deployable Helm chart (values.yaml, templates/) lives
+# in the manifests repo, which ArgoCD watches. This copy exists so app devs
+# can see what they're shipping (name/version) without owning deploy config.
+apiVersion: v2
+name: payments-api
+description: Handles payment processing
+type: application
+version: 0.1.0
+appVersion: "1.0.0"

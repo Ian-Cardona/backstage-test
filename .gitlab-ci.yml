@@ -1,0 +1,15 @@
+stages:
+  - build
+  - push
+
+build:
+  stage: build
+  script:
+    - docker build -t 123456789012.dkr.ecr.us-east-1.amazonaws.com/payments-api:$CI_COMMIT_SHORT_SHA .
+
+push:
+  stage: push
+  script:
+    - docker push 123456789012.dkr.ecr.us-east-1.amazonaws.com/payments-api:$CI_COMMIT_SHORT_SHA
+  only:
+    - main
